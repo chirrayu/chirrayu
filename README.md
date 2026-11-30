@@ -1,104 +1,161 @@
-
 <div align="center">
 
-# Hey, I'm Chirrayu Sharma 👋
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090909,50:242424,100:8F1118&text=CHIRRAYU%20SHARMA&fontColor=F5F5F5&fontSize=48&fontAlignY=42&desc=ENGINEERING%20THE%20UNUSUAL&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Chirrayu Sharma banner" />
 
-### Software Engineering · AI/ML · IoT · Systems · Cybersecurity
+### SOFTWARE ENGINEERING · AI/ML · IoT · SYSTEMS · CYBERSECURITY
 
-Building things across software, hardware, and systems — and learning how they work under the hood.
+**Building across software, hardware, and systems — curious about what happens beneath the surface.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-khaki-beta-26oj7ftdy9.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chirrayu-sharma-37138b375/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chirrayusharma/)
+<br/>
+
+<a href="https://portfolio-chirrayus-projects.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/chirrayu-sharma-37138b375/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/chirrayu">
+  <img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.instagram.com/chirrayusharma/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-171717?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=A0A0A0&center=true&vCenter=true&width=650&lines=Exploring+intelligent+systems.;Building+software+that+solves+real+problems.;Learning+how+technology+works+under+the+hood.;Curiosity+is+the+最+useful+dependency." alt="Typing introduction" />
 
 </div>
 
 ---
 
-## 🧭 About Me
+## `01 / THE PERSON`
 
-I'm a Computer Science Engineering student at **UPES**, interested in building useful products and understanding the systems behind them. My work spans backend and full-stack development, AI/ML, IoT, Linux and operating systems, cybersecurity, and automation.
+I'm a Computer Science Engineering student at **UPES**, specializing in **Cybersecurity**.
 
-- 🧠 Exploring AI/ML and intelligent applications
-- 🔌 Interested in IoT and hardware-software integration
-- 🛡️ Building and learning with defensive security and network tooling
-- 🐧 Experimenting with Linux, systems programming, and Astra Linux
-- 🧰 I like understanding how things work—not just getting them to run.
-- 🤝 Open to interesting projects, hackathons, and collaboration.
+My interests live at the intersection of software engineering, AI/ML, IoT, systems, and security. I enjoy moving between layers of the stack — from building applications and APIs to experimenting with Linux, networks, automation, and intelligent systems.
 
-## 🚀 Featured Projects
+- 🧠 Exploring AI/ML and intelligent applications.
+- 🔌 Interested in IoT and hardware–software integration.
+- 🛡️ Learning defensive security, network tooling, and threat detection.
+- 🐧 Experimenting with Linux, operating systems, and system-level workflows.
+- ⚙️ Interested in cloud infrastructure, automation, and DevOps.
+- 🤝 Open to meaningful projects, hackathons, internships, and collaboration.
 
-| Project | What it is |
-|---|---|
-| 🩺 [**HEAT-T — Wearable Health Track Device**](https://github.com/chirrayu/Wearable-Health-Track-Device) | An IoT + AI/ML project focused on wearable health tracking and intelligent computing. |
-| 🎬 [**MovieTime**](https://github.com/chirrayu/MovieTime) | Movie and TV discovery with local recommendations and real-time synchronized Watch Parties. |
-| 🕵️ [**Trojan Detector**](https://github.com/chirrayu/Trojan-Detector) | A Python security prototype exploring behavioral signals, process activity, DNS/network correlation, and risk assessment. |
-| 🔎 [**Port Scanner**](https://github.com/chirrayu/port-scanner) | A modular Python networking tool exploring TCP/UDP scanning, service detection, and structured scan output. |
-| 🚗 [**WheelsOnRent**](https://github.com/chirrayu/WheelsOnRent) | A vehicle rental and booking platform with customer booking flows and administration features. |
-| 🐧 [**Astra Linux**](https://github.com/chirrayu/Astra-Linux) | An early-stage Arch Linux-based distribution project, developed in phases with a learning-focused setup in mind. |
-| 🧾 [**UPES Complaint Management System**](https://github.com/chirrayu/Upes-complaint-management-system) | A complaint management application project for a university context. |
+> I don't just want to know that something works. I want to understand **why it works, where it breaks, and how to make it better.**
 
-## 🧰 Tech Stack
+---
+
+## `02 / SELECTED BUILDS`
+
+A few projects from my engineering playground. Each one explores a different problem space.
+
+| Project | What lives inside |
+|:--|:--|
+| 🩺 **[Heal-T — Wearable Health Track Device](https://github.com/chirrayu/Wearable-Health-Track-Device)** | An IoT and AI/ML project exploring wearable health tracking and intelligent computing. |
+| 🕵️ **[Trojan Detector](https://github.com/chirrayu/Trojan-Detector)** | A Python security prototype exploring behavioral signals, process activity, DNS/network correlation, and risk assessment. |
+| 🔎 **[Port Scanner](https://github.com/chirrayu/port-scanner)** | A modular Python networking tool exploring TCP/UDP scanning, service detection, and structured scan output. |
+| 🚗 **[WheelsOnRent](https://github.com/chirrayu/WheelsOnRent)** | A vehicle rental platform with customer booking flows and administration features. |
+| 🎬 **[MovieTime](https://github.com/chirrayu/MovieTime)** | Movie and TV discovery with local recommendations and synchronized watch-party experiences. |
+| 🐧 **[Astra Linux](https://github.com/chirrayu/Astra-Linux)** | An early-stage Arch-based Linux distribution project developed as a phased systems-learning experience. |
+| 🧾 **[UPES Complaint Management System](https://github.com/chirrayu/Upes-complaint-management-system)** | A complaint-management application project for a university context. |
+
+**Also building:** [CodeHustle — UPES Hypervision](https://codehustle11.upeshypervision.in), a hackathon platform project.
+
+---
+
+## `03 / MY TOOLKIT`
+
+Technologies are tools, not personality traits. Here's what I've been working with and exploring.
 
 ### Languages
 
 <p>
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-171717?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C"/>
+  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Kotlin-171717?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL"/>
 </p>
 
-### Frameworks, Platforms & Tools
+### Frameworks & Development
 
 <p>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Django-171717?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"/>
+  <img src="https://img.shields.io/badge/Flask-171717?style=for-the-badge&logo=flask&logoColor=F5F5F5" alt="Flask"/>
+  <img src="https://img.shields.io/badge/FastAPI-171717?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 </p>
 
-## 🏅 Highlights
+### Data, Cloud & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/AWS-171717?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Azure-171717?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Linux-171717?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/Selenium-171717?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium"/>
+</p>
+
+**Areas I work across:** REST APIs · Backend Development · AI/ML · Cybersecurity · Networking · Automation · Cloud Fundamentals · Linux Systems · DSA
+
+---
+
+## `04 / MILESTONES`
 
 - 🏆 **4th place** in a national-level CSI hackathon.
-- 🧑‍💻 Worked on student and hackathon-focused software projects.
+- 🧑‍💻 Contributed to student-focused and hackathon-oriented software projects.
+- 🧭 **Associate Technical Head — UPES Hypervision.**
 - 🍽️ Gained planning and operations experience through a Bhook internship.
 
-## 📜 Certifications
+### Certifications
 
 - AWS Cloud Practitioner
 - Oracle AI/ML Foundations
 - Cyber Security Essentials — IIT Jodhpur
 
-## 📊 GitHub Activity
+---
+
+## `05 / GITHUB SIGNAL`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chirrayu&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chirrayu&show_icons=true&hide_border=true&bg_color=090909&title_color=F5F5F5&text_color=A0A0A0&icon_color=D71920&ring_color=D71920" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirrayu&layout=compact&hide_border=true&bg_color=090909&title_color=F5F5F5&text_color=A0A0A0" alt="Most used languages"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirrayu&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=chirrayu&hide_border=true&theme=transparent" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=chirrayu&hide_border=true&background=090909&ring=D71920&fire=D71920&currStreakLabel=F5F5F5&sideLabels=A0A0A0&currStreakNum=F5F5F5&sideNums=F5F5F5&dates=777777" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
+## `06 / TRANSMISSION`
+
+Have an interesting idea, a challenging problem, or something ambitious you're building? I'm always up for a good conversation.
+
 <div align="center">
 
-### Always building. Always learning. Occasionally debugging something that worked five minutes ago. 💀
+<a href="https://www.linkedin.com/in/chirrayu-sharma-37138b375/">
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-D71920?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+<a href="https://github.com/chirrayu">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-GitHub-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+</a>
 
-*If you're building something interesting, let's connect.*
+<br/><br/>
+
+**ALWAYS BUILDING. ALWAYS LEARNING.**
+
+*Occasionally debugging something that worked five minutes ago.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090909,50:D71920,100:090909" width="80%" alt=""/>
+
+<sub>Designed with curiosity · Built with persistence · Powered by too many tabs</sub>
 
 </div>
